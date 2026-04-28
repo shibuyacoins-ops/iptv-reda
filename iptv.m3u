@@ -1,0 +1,48 @@
+#EXTM3U
+
+# ===== MAROC =====
+#EXTINF:-1,Al Aoula
+http://154.58.202.185:8000/play/a03t
+
+#EXTINF:-1,2M Monde
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+
+#EXTINF:-1,Arryadia
+https://cdn-globecast.akamaized.net/live/eds/arriadia/hls_snrt/index.m3u8
+
+#EXTINF:-1,Arrabiaa
+https://cdn-globecast.akamaized.net/live/eds/arrabiaa/hls_snrt/index.m3u8
+
+#EXTINF:-1,Al Maghribia
+https://cdn-globecast.akamaized.net/live/eds/al_maghribia_snrt/hls_snrt/index.m3u8
+
+#EXTINF:-1,Assadissa
+https://cdn-globecast.akamaized.net/live/eds/assadissa/hls_snrt/index.m3u8
+
+#EXTINF:-1,Medi 1 TV
+https://streaming1.medi1tv.com/live/smil:medi1tv.smil/playlist.m3u8
+
+#EXTINF:-1,Medi 1 TV Arabic
+https://streaming1.medi1tv.com/live/smil:medi1ar.smil/playlist.m3u8
+
+#EXTINF:-1,Tamazight
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/tamazight_tv8_snrt/hls_snrt/index.m3u8
+
+#EXTINF:-1,Chada TV
+https://chadatv.vedge.infomaniak.com/livecast/chadatv/playlist.m3u8
+
+#EXTINF:-1,M24 TV
+https://63df3191463ce.streamlock.net/live/ngrp:Live2.stream_all/index.m3u8
+
+#EXTINF:-1,MAP TV
+https://www.maptvnews.ma/live/smil:OutStream1.smil/playlist.m3u8
+
+# ===== NEWS =====
+#EXTINF:-1,Al Jazeera Arabic
+https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8
+
+#EXTINF:-1,Al Jazeera Mubasher
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+
+#EXTINF:-1,France 24 Arabic
+https://ythls.armelin.one/channel/UCdTyuXgmJkG_O8_75eqej-w.m3u8
